@@ -36,8 +36,8 @@ The agent uses LiveKit Inference for speech and language models, so you don't ne
 ### 1. Clone the repo and install
 
 ```bash
-git clone https://github.com/vobiz-ai/LiveKit-Vobiz-Outbound.git
-cd LiveKit-Vobiz-Outbound
+git clone https://github.com/vobiz-ai/vobiz-livekit-outbound.git
+cd vobiz-livekit-outbound
 uv venv && uv pip install -r requirements.txt
 cp .env.example .env.local
 ```
@@ -99,14 +99,14 @@ To change the voice, models or prompt, edit `agent.py`.
 
 - [Match inbound calls to Vobiz records](./INBOUND-CALL-CORRELATION.md)
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/livekit-vobiz-outbound)
-- [LiveKit inbound voice agent on a Vobiz number](https://github.com/vobiz-ai/Livekit-vobiz-inbound): answer calls with a LiveKit agent too.
-- [LiveKit answering machine detection agent](https://github.com/vobiz-ai/Livekit-Vobiz-Machine-Detection-Agent-example): check for voicemail before the agent speaks.
+- [LiveKit inbound voice agent on a Vobiz number](https://github.com/vobiz-ai/vobiz-livekit-inbound): answer calls with a LiveKit agent too.
+- [LiveKit answering machine detection agent](https://github.com/vobiz-ai/vobiz-livekit-machine-detection): check for voicemail before the agent speaks.
 - [Place outbound phone calls from your AI agent](https://www.vobiz.ai/docs/guides/ai-voice-agent/outbound): the outbound pattern for any AI platform.
 - [LiveKit and Vobiz: real-time AI calls on SIP](https://www.vobiz.ai/docs/integrations/livekit): the full Vobiz and LiveKit setup guide.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/LiveKit-Vobiz-Outbound/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-livekit-outbound/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
